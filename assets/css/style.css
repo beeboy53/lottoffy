@@ -1,0 +1,15 @@
+/* assets/css/style.css */
+/* You can add custom styles here to override Tailwind or add specific styles */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap');
+
+body {
+    font-family: 'Roboto', 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Example of a custom style */
+.lotto-card {
+    /* Custom card styles if needed */
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "US Mega Millions",
+    "jackpot": "$550,000,000",
+    "img": "assets/images/sample1.jpg"
+  },
+  {
+    "name": "US Powerball",
+    "jackpot": "$320,000,000",
+    "img": "assets/images/sample2.jpg"
+  },
+  {
+    "name": "EuroMillions",
+    "jackpot": "\u20ac42,000,000",
+    "img": "assets/images/sample3.jpg"
+  }
+]

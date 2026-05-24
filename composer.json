@@ -1,0 +1,29 @@
+{
+    "name": "dell/lottoffy",
+    "description": "lottery code",
+    "autoload": {
+        "psr-4": {
+            "Dell\\Lottoffy\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Awwal Malik Olamilekan",
+            "email": "awwalmalik4@gmail.com"
+        }
+    ],
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/coinpaymentsnet/coinpayments-php"
+        }
+    ],
+    "require": {
+        "stripe/stripe-php": "^10.0",
+        "phpmailer/phpmailer": "^6.9",
+        "razorpay/razorpay": "^2.9",
+        "coinpaymentsnet/coinpayments-php": "dev-master"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
